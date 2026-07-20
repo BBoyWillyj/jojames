@@ -24,9 +24,9 @@ export default function ProjectGrid() {
                 className="object-cover transition-transform group-hover:scale-105"
               />
             </div>
-            <div className="p-4 bg-white">
+            {/* <div className="p-4 bg-white">
               <h3 className="font-bold text-sm uppercase">{p.title}</h3>
-            </div>
+            </div> */}
           </Link>
         ))}
       </div>
