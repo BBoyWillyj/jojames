@@ -18,7 +18,7 @@ export default function ProjectGrid() {
             <div className="relative w-full h-56">
               <Image
                 src={p.image}
-                alt={p.title}
+                alt="title"
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"
                 className="object-cover transition-transform group-hover:scale-105"
