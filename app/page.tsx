@@ -1,6 +1,8 @@
 import React from 'react';
 import Hero from "@/components/Hero";
+import ProjectGrid from "@/components/ProjectGrid"; 
 import Link from "next/link";
+import TestimonialsAndStats from '@/components/TestimonialsAndStats';
 
 export default function Home() {
   const features = [
@@ -28,8 +30,8 @@ export default function Home() {
             <p className="text-brand-textMuted mb-8 text-sm md:text-base">
               We stand apart through our commitment to structural excellence, safe worksite environments, and absolute transparency from blueprints to handover.
             </p>
-            <Link 
-              href="/contact" 
+            <Link
+              href="/contact"
               className="inline-block bg-brand-accent hover:bg-brand-dark text-white font-bold tracking-wider uppercase text-xs px-6 py-3.5 transition-colors rounded"
             >
               Get Started Now
@@ -38,8 +40,8 @@ export default function Home() {
 
           <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
             {features.map((feat, index) => (
-              <div 
-                key={index} 
+              <div
+                key={index}
                 className="bg-white p-8 rounded border border-slate-100 hover:border-brand-accent shadow-sm hover:shadow-md transition-all duration-300"
               >
                 {/* Visual Accent Border */}
@@ -52,6 +54,12 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Dynamic Responsive Recent Projects Block */}
+      <ProjectGrid />
+
+      {/* Testimonials */}
+      <TestimonialsAndStats />
+
       {/* Fast CTA Section */}
       <section className="bg-brand-dark text-white py-16 px-6 text-center">
         <div className="max-w-3xl mx-auto">
@@ -61,8 +69,8 @@ export default function Home() {
           <p className="text-slate-400 mb-8 max-w-xl mx-auto text-sm">
             Ready to break ground on your next enterprise, commercial, or residential layout? Reach out to our engineers today.
           </p>
-          <Link 
-            href="/contact" 
+          <Link
+            href="/contact"
             className="bg-brand-accent hover:bg-white hover:text-brand-accent text-white font-black tracking-wider uppercase px-8 py-4 rounded transition-all text-sm shadow-lg"
           >
             Request a Proposal
