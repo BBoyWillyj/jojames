@@ -19,15 +19,15 @@ export default function Hero() {
           <span className="text-brand-accent">With Us Today</span>
         </h1>
         <p className="text-slate-300 max-w-xl mx-auto mb-8 text-base md:text-lg">
-          We deliver world-class infrastructure, building beautifully with the best possible materials and qualified experts.
+          We design, build and renovate your dream home
         </p>
         <div className="flex flex-wrap justify-center gap-4">
-          <button className="bg-brand-accent hover:bg-white hover:text-brand-accent transition-colors font-bold uppercase tracking-wider px-8 py-4 text-sm rounded shadow-lg">
+          <a
+            href="/about"
+            className="bg-brand-accent hover:bg-white hover:text-brand-accent transition-colors font-bold uppercase tracking-wider px-8 py-4 text-sm rounded shadow-lg"
+          >
             Learn More
-          </button>
-          <button className="border-2 border-white hover:border-brand-accent hover:text-brand-accent transition-colors font-bold uppercase tracking-wider px-8 py-4 text-sm rounded">
-            Our Portfolio
-          </button>
+          </a>
         </div>
       </div>
     </section>
