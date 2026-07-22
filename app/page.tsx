@@ -12,6 +12,15 @@ export default function Home() {
     { title: "24/7 Support", desc: "A dedicated project management team to keep you updated at every major construction phase." },
   ];
 
+  const phoneNumber = '08038652897';
+  const prefilledMessage =
+    "Hi! I came across your construction company and I'm interested in learning more about your services. I have a few questions and would appreciate your assistance when you're available. Thank you!";
+
+  const getWhatsAppLink = () => {
+    const encodedMessage = encodeURIComponent(prefilledMessage);
+    return `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+  };
+
   return (
     <>
       {/* Hero Header */}
@@ -61,7 +70,7 @@ export default function Home() {
       <TestimonialsAndStats />
 
       {/* Fast CTA Section */}
-      <section className="bg-brand-dark text-white py-16 px-6 text-center">
+      <section id="contact" className="bg-brand-dark text-white py-16 px-6 text-center">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight mb-4">
             Building Long Lasting Relationships
@@ -69,14 +78,17 @@ export default function Home() {
           <p className="text-slate-400 mb-8 max-w-xl mx-auto text-sm">
             Ready to break ground on your next enterprise, commercial, or residential layout? Reach out to our engineers today.
           </p>
-          <Link
-            href="/contact"
+          <a
+            href={getWhatsAppLink()}
+            target="_blank"
+            rel="noopener noreferrer"
             className="bg-brand-accent hover:bg-white hover:text-brand-accent text-white font-black tracking-wider uppercase px-8 py-4 rounded transition-all text-sm shadow-lg"
           >
-            Request a Proposal
-          </Link>
+            Contact Us
+          </a>
         </div>
       </section>
     </>
   );
 }
+

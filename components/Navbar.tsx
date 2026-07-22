@@ -33,9 +33,7 @@ export default function Navbar() {
           </ul>
 
           <a
-            href={getWhatsAppLink()}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             className="hidden md:inline-flex bg-brand-dark hover:bg-slate-800 px-5 py-2.5 rounded text-sm font-bold tracking-wider uppercase transition-all"
           >
             Contact Us
